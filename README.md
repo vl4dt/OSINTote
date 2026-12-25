@@ -15,6 +15,10 @@ OSINTote is a modular Open Source Intelligence (OSINT) collection and analysis p
 - **Encrypted storage**: AES-256-GCM for API keys and sensitive data
 - **Structured logging**: JSON logs with SSE log streaming to the Web UI
 
+## Why I built this
+
+OSINT work means juggling DNS, WHOIS, HTTP probes, and reputation APIs across many targets — and every tool does exactly one stage, with results scattered across tabs and text files. I wanted one modular pipeline (CLI + web UI) that chains all the stages, streams progress live, layers pluggable AI analysis on top, and keeps API keys encrypted on disk.
+
 ## Quick Start
 
 ### Prerequisites
